@@ -1,0 +1,151 @@
+{
+  "dog": {
+    "general": [
+      "Dogs are social animals and require daily interaction and exercise.",
+      "Fresh water should always be available.",
+      "Annual veterinary checkups are recommended for adults; biannual for seniors.",
+      "Dental hygiene is important — brush teeth 2-3 times per week."
+    ],
+    "Walking": {
+      "frequency": "2-3 times daily",
+      "tips": [
+        "Adult dogs need at least 30-60 minutes of exercise per day.",
+        "Morning and evening walks help regulate sleep and digestion.",
+        "Avoid walking within 1 hour of meals to reduce bloat risk.",
+        "Senior dogs may need shorter, more frequent walks to preserve joint mobility."
+      ]
+    },
+    "Feeding": {
+      "frequency": "Twice daily for adults, three times daily for puppies",
+      "tips": [
+        "Feed at consistent times to regulate digestion.",
+        "Portion size depends on weight and activity level — follow package guidelines.",
+        "Do not leave food out for more than 20 minutes.",
+        "Avoid feeding immediately before or after vigorous exercise."
+      ]
+    },
+    "Medication": {
+      "frequency": "As prescribed — typically morning or with food",
+      "tips": [
+        "Administer medication at the same time each day.",
+        "Many medications are best given with a small amount of food to reduce stomach upset.",
+        "Flea, tick, and heartworm prevention should be given monthly.",
+        "Keep a medication log to avoid missed or double doses."
+      ]
+    },
+    "Grooming": {
+      "frequency": "Brushing weekly; bathing every 4-6 weeks",
+      "tips": [
+        "Brush coat at least once weekly to prevent matting and shedding.",
+        "Trim nails every 3-4 weeks or when you hear clicking on the floor.",
+        "Check and clean ears weekly to prevent infection.",
+        "Use only dog-safe shampoo — human shampoo disrupts skin pH."
+      ]
+    },
+    "age_notes": {
+      "puppy": [
+        "Puppies under 6 months need 3 meals per day.",
+        "Limit walks to 5 minutes per month of age to protect developing joints.",
+        "Socialization and basic training should start early.",
+        "More frequent vet visits are needed in the first year for vaccinations."
+      ],
+      "senior": [
+        "Dogs over 7 years benefit from biannual vet checkups.",
+        "Reduce walk intensity but maintain frequency to preserve joint mobility.",
+        "Consider joint supplements such as glucosamine.",
+        "Watch for changes in appetite, thirst, or energy as early signs of illness."
+      ]
+    }
+  },
+  "cat": {
+    "general": [
+      "Cats are independent but still benefit from daily interaction.",
+      "Fresh water should always be available — cats are prone to dehydration.",
+      "Annual vet visits are recommended for adult cats.",
+      "Cats need mental stimulation to prevent boredom and stress."
+    ],
+    "Feeding": {
+      "frequency": "Twice daily for adults",
+      "tips": [
+        "Feed at consistent times to establish a routine.",
+        "Measure portions carefully — cats are prone to obesity.",
+        "Wet food helps with hydration; dry food supports dental health.",
+        "Avoid feeding milk or dog food."
+      ]
+    },
+    "Grooming": {
+      "frequency": "Short-haired: weekly; long-haired: every 2-3 days",
+      "tips": [
+        "Brush to reduce shedding and prevent hairballs.",
+        "Check ears weekly and clean gently with a damp cloth if needed.",
+        "Trim nails every 2-3 weeks.",
+        "Most cats self-groom, but older or overweight cats may need assistance."
+      ]
+    },
+    "Medication": {
+      "frequency": "As prescribed",
+      "tips": [
+        "Administer medication at the same time each day.",
+        "Use a pill pocket or mix with a small amount of wet food if needed.",
+        "Monthly flea prevention is important even for indoor cats.",
+        "Keep a medication log to avoid missed or double doses."
+      ]
+    },
+    "Other": {
+      "frequency": "Daily litter cleaning; playtime twice daily",
+      "tips": [
+        "Scoop litter box at least once daily; full change weekly.",
+        "Provide 15-20 minutes of interactive play twice per day.",
+        "Offer scratching posts to protect furniture and maintain nail health.",
+        "Rotate toys to maintain interest and prevent boredom."
+      ]
+    },
+    "age_notes": {
+      "puppy": [
+        "Kittens under 6 months need 3-4 small meals per day.",
+        "Socialization is critical in the first 12 weeks.",
+        "Schedule initial vaccinations and spay/neuter consultation early."
+      ],
+      "senior": [
+        "Cats over 10 years benefit from biannual vet checkups.",
+        "Senior cats may need softer food if dental issues arise.",
+        "Monitor litter box usage for signs of kidney or urinary issues.",
+        "Provide ramps or steps to help seniors reach elevated resting spots."
+      ]
+    }
+  },
+  "other": {
+    "general": [
+      "Research species-specific care requirements before establishing routines.",
+      "Fresh water and appropriate food should always be available.",
+      "Regular health monitoring is important for all pets.",
+      "Consult a veterinarian experienced with your pet's species for guidance."
+    ],
+    "Feeding": {
+      "frequency": "Varies by species — consult species-specific guidelines",
+      "tips": [
+        "Feed species-appropriate food only.",
+        "Maintain consistent feeding times each day.",
+        "Remove uneaten food promptly to prevent spoilage.",
+        "Monitor weight and adjust portions accordingly."
+      ]
+    },
+    "Grooming": {
+      "frequency": "Varies by species",
+      "tips": [
+        "Research grooming needs specific to your pet's species.",
+        "Check for signs of illness or injury during grooming sessions.",
+        "Handle gently and consistently to build trust over time."
+      ]
+    },
+    "Other": {
+      "frequency": "Daily observation recommended",
+      "tips": [
+        "Observe behavior daily to catch early signs of illness.",
+        "Ensure habitat or environment is appropriately maintained.",
+        "Provide enrichment activities suited to the species.",
+        "Keep a health journal to track any changes over time."
+      ]
+    }
+  }
+}
